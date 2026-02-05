@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lume&Co | Aesthetic Home & Lifestyle Finds</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #2e2e2e;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f5efe6;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #2e2e2e;
+      font-weight: 400;
+    }
+
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(to bottom, rgba(245,239,230,0.9), rgba(255,255,255,0.9)),
+        url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero h2 {
+      font-size: 52px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      background: #2e2e2e;
+      color: #ffffff;
+      padding: 14px 40px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #000;
+    }
+
+    .collections {
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .collections h3 {
+      font-size: 34px;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #f5efe6;
+      border-radius: 22px;
+      padding: 60px 20px;
+      font-size: 20px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      background: #efe6da;
+    }
+
+    .story {
+      padding: 90px 20%;
+      background: #f5efe6;
+      text-align: center;
+    }
+
+    .story h3 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .story p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    footer {
+      padding: 40px;
+      text-align: center;
+      background: #ffffff;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 36px;
+      }
+
+      .story {
+        padding: 60px 10%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Lume&Co</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Aesthetic Finds for Your Everyday</h2>
+    <p>Curated decor, beauty & lifestyle pieces designed to elevate your space and bring calm, warmth, and beauty into your life.</p>
+    <a href="#" class="btn">Shop Now</a>
+  </div>
+</section>
+
+<section class="collections">
+  <h3>Shop by Mood</h3>
+  <div class="grid">
+    <div class="card">Glow Spaces ✨</div>
+    <div class="card">Glow Rituals 🌸</div>
+    <div class="card">Everyday Aesthetic 📱</div>
+  </div>
+</section>
+
+<section class="story">
+  <h3>Our Story</h3>
+  <p>
+    At <strong>Lume&Co</strong>, we believe your space should feel calm, beautiful, and inspiring.
+    We carefully curate aesthetic pieces that elevate everyday living and turn ordinary moments into something special.
+  </p>
+</section>
+
+<footer>
+  © 2026 Lume&Co — Designed with calm & creativity.
+</footer>
+
+</body>
+</html>
